@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.log
+
+src/OrderGenerator/fix_log/
+src/OrderGenerator/fix_store/
+src/OrderAccumulator/fix_log/
+src/OrderAccumulator/fix_store/
